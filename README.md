@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aditya Sinha
 
-### Backend Engineer at [@Skidos](https://skidos.com) | Distributed Systems & Observability
+### Backend Engineer at [@DodoPayments](https://dodopayments.com/) | Distributed Systems & Observability
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=breach1247&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
