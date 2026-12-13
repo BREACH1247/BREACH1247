@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aditya Sinha
 
-### Backend Engineer at [@DodoPayments](https://dodopayments.com/) | Distributed Systems & Observability
+### Backend Engineer at [@DodoPayments](https://dodopayments.com/) | Reliable Data & Media Pipelines
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=breach1247&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -13,10 +13,10 @@
 
 ## 🚀 About Me
 
-Backend engineer specializing in **high-performance systems**, **media pipelines**, and **observability at scale**. I build reliable infrastructure that powers production systems handling millions of transactions, with a proven track record of reducing operational costs and shipping features with zero-downtime deployments.
+Backend engineer with a track record of building **reliable data and media pipelines**, reducing operational costs through **infrastructure and architecture optimization**, and shipping backend systems with **production-grade reliability**.
 
-**Currently:** Building video ingestion and processing pipelines at **Skidos**
-**Previously:** SDE-1 Backend at **Samespace**, working on AI-driven search and LLM infrastructure
+**Now:** Backend Engineer at **Dodo Payments**
+**Before:** At **Skidos**, I owned an end-to-end HLS video ingestion pipeline and a voice-over pipeline deployed across 14 languages. Before that, at **Samespace**, I built high-throughput notification delivery and AI-driven semantic search on QdrantDB.
 
 ### 🎯 Core Expertise
 - **Video & Media Pipelines** – HLS streaming, adaptive bitrate transcoding, CDN optimization
@@ -38,15 +38,15 @@ Backend engineer specializing in **high-performance systems**, **media pipelines
 
 - **Email:** [sinhaditya50@gmail.com](mailto:sinhaditya50@gmail.com)
 - **Portfolio:** [sinhaditya.com](https://sinhaditya.com)
-- **Resume:** [View on Google Drive](https://drive.google.com/file/d/1uKEsjHQ7d1QaktG5lU_kCCJnhg05kKoH/view?usp=drive_link)
+- **Resume:** [View on Google Drive](https://drive.google.com/file/d/1WYF9gRfDZtXFsj71SV93Rx7nfzj_dtyI/view?usp=sharing)
 
 ---
 
 ## 🔗 Connect With Me
 
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/kingsmen4747)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditya-s-a07a54121)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://www.leetcode.com/kingsmen47)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-s-a07a54121/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/kingsmen47/)
 
 ---
 
@@ -94,18 +94,23 @@ Backend engineer specializing in **high-performance systems**, **media pipelines
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![GPT-4 / LLMs](https://img.shields.io/badge/GPT--4%20%26%20LLMs-412991?style=flat-square)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square)
+![Gemini / Google ADK](https://img.shields.io/badge/Gemini%20%2F%20Google%20ADK-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 ---
 
 ## 💼 Professional Experience
 
-### **Software Engineer @ Skidos** *(March 2025 – Present)*
+### **Backend Engineer @ Dodo Payments** *(November 2026 – Present)*
+Building backend systems for payments infrastructure.
+
+### **Software Engineer @ Skidos** *(March 2025 – November 2026)*
 Building the backbone of a kids' educational platform with focus on video delivery and AI-powered content.
 
 **Key Projects:**
 - **Video Ingestion Pipeline** – Engineered end-to-end HLS adaptive bitrate streaming system, delivering chunks on-demand to reduce CDN bandwidth
 - **Multi-Language Voice-Over Pipeline** – Automated content localization across 14 languages using GPT-4 rule engine, ElevenLabs synthesis, and CDN delivery (days to minutes turnaround)
-- **Cost Optimization** – Migrated stale data to cold storage and overhauled indexing strategy, achieving significant managed DB cost reduction
+- **DB Cost Reduction** – Migrated stale data to cold storage and overhauled indexing and retention strategy, improving query performance across hot-path APIs
 - **API Refactoring** – Led phased migration of 150+ APIs to Domain-Driven Design (DDD) service layers with zero production impact
 
 ### **SDE-1 Backend @ Samespace** *(March 2024 – March 2025)*
@@ -121,23 +126,23 @@ Developed AI-powered communication and search platform, handling real-time data 
 
 ## 🔬 Featured Projects
 
-### **HLS Video Streaming Pipeline** *(2025)*
+### **[HLS Video Streaming Pipeline](https://github.com/BREACH1247/HLS-Pipeline)** *(2025)*
 > Go, Docker, RabbitMQ, MinIO, PostgreSQL, Redis, Nginx, FFmpeg, Prometheus, Grafana
 
-Scalable microservices-based video transcoding and delivery system.
+Turns an uploaded MP4 into HLS with adaptive bitrate: a Go upload service stores the file in MinIO and queues one job per rendition, FFmpeg workers transcode in parallel, and NGINX serves the segments.
 - M3U8 chunked streaming with adaptive bitrate (480p/720p/1080p) and seamless quality switching
 - RabbitMQ-driven async job orchestration with horizontally scalable FFmpeg workers
 - MinIO (S3-compatible) for durable artifact storage
 - Production-grade observability with Prometheus metrics and Grafana dashboards
 
-### **Semantic Search & Vector Database**
-> Go, QdrantDB, gRPC, OpenTelemetry
+### **[Trading Agent](https://github.com/BREACH1247/Trading-Agent)** *(2026)*
+> Go, Alpaca API, Ollama, Gemini (Google ADK), Telegram, SQLite, Docker
 
-AI-powered search engine for contacts and conversations.
-- Document chunking and embedding generation
-- Cosine similarity search with confidence thresholding
-- Low operational overhead, self-serve infrastructure
-- Full-text and image retrieval capabilities
+Multi-source trading signal orchestration for Alpaca.
+- Concurrent engines ingest technical, news, earnings and macro data into a bounded signal queue
+- Local LLM (Ollama) classifies news and macro sentiment
+- A learned meta-model combines per-ticker signals into a single probability
+- A Gemini analyst built with Google ADK asks for human approval on Telegram before an order goes live
 
 ---
 
@@ -146,6 +151,13 @@ AI-powered search engine for contacts and conversations.
 **B.Tech – Information Technology**
 Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, Odisha
 *Graduated 2024 | CGPA: 8.9*
+
+---
+
+## 🏸 Off the Clock
+
+- **Badminton** – I love it; I used to play at a national level
+- **Gaming** – there's a small dodo game on [my portfolio](https://sinhaditya.com)
 
 ---
 
